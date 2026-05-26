@@ -5,7 +5,7 @@ let user1 = {
         temporaryaddress: "dhangadhi",
         permanentaddress: "ktm",
         district: "kailali",
-        Wardno: "5"
+        wardno: "5"
     }
 };
 
@@ -14,15 +14,15 @@ let user2 = {
     age: 35,
     address: {
         temporaryaddress: "dhang",
-        packageermanentaddress: "balaju",
+        permanentaddress: "balaju",
         district: "kailali",
         wardno: "7",
         municipality: "dhangadhi",
         mayor: "Gopi hamal"
     }
-}
+};
 
-let insititute = {
+let institute = {
     name: "mindriser",
     estd: "1984",
     location: "putalisadak",
@@ -35,13 +35,14 @@ let insititute = {
             fees: "19,000",
         },
         course2: {
-            name: " QA",
+            name: "QA",
             duration: "2months",
             fees: "19,000",
         },
         course3: {
-            name: " digital marketing",
+            name: "Digital marketing",
             duration: "4months",
             fees: "14,000",
         },
     }
+};

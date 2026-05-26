@@ -12,7 +12,9 @@ let users = [
     subjects: ["js", "node"],
   },
 ];
-
+users.forEach(user => {
+  console.log(`${user.name} is studying ${user.subjects.join(", ")}`);
+});
 
 /* 
     output:

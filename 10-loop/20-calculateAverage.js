@@ -1,5 +1,13 @@
+
+
 let numbers = [10, 20, 30, 40, 50];
 
+function calculateAverage(arr) {
+    const sum = arr.reduce((total, num) => total + num, 0);
+    return sum / arr.length;
+}
+
+console.log(calculateAverage(numbers)); // 30
 /*
 TODO: Create a function called calculateAverage that takes an array of numbers and returns their average.
 
