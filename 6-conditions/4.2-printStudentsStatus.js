@@ -16,7 +16,7 @@ let users = [
 
 */
 function findUsers() {
- for (let user of users) {
+  for (let user of users) {
     if (user.percentage >= 40) {
       console.log(user.name + " has passed");
     } else {

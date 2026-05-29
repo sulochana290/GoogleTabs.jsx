@@ -11,9 +11,10 @@ let isSeller = false;
         output:
         no, he cannot add new products
 */
-if (isSeller){
-    console.log("yes,he can a add new product")}
-    else {
-      console.log("no, he cannot add new product")  
-    }
+if (isSeller) {
+    console.log("yes,he can a add new product")
+}
+else {
+    console.log("no, he cannot add new product")
+}
 
